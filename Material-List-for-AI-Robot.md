@@ -27,7 +27,7 @@ Purchase
 | Infrared Lamp | 2 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/infrared-lamp.png]] | [CAD](https://github.com/chaolunner/CloudNotes/blob/master/Assets/Robot/pdfs/infrared-lamp.pdf) |
 | LU6N Battery Gapacity Tester | 1 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/ly6n-battery-gapacity-tester.png]] | [CAD](https://github.com/chaolunner/CloudNotes/blob/master/Assets/Robot/pdfs/ly6n-battery-gapacity-tester.pdf) |
 | LanBoo Button M16 | 3 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/lanboo-button-m16.png]] | [CAD](https://github.com/chaolunner/CloudNotes/blob/master/Assets/Robot/pdfs/lanboo-button.pdf) |
-| 2.54mm GPIO Male / Female Pin Header 2x20 Pins | 3 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/2.54mm-gpio-male-female-pin-header.png]] | [CAD](https://github.com/chaolunner/CloudNotes/blob/master/Assets/Robot/pdfs/2.54mm-gpio-male-female-pin-header.pdf) |
+| 2.54mm DC3 40P Right Angle | 3 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/2.54mm-dc3-40p-right-angle.png]] | [CAD](https://github.com/chaolunner/CloudNotes/blob/master/Assets/Robot/pdfs/2.54mm-dc3-40p-right-angle.pdf) |
 | 8mm Hollow Copper Pillar M3 | 8 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/8mm-copper-pillar-m3.png]] |  |
 | 11mm Hollow Copper Pillar M3 | 4 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/11mm-copper-pillar-m3.png]] |  |
 | 50mm Hollow Copper Pillar M3 | 8 | [[https://github.com/chaolunner/RaspberryPi/wiki/images/50mm-copper-pillar-m3.png]] |  |
